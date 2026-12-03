@@ -1,0 +1,128 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-right: 0;
+    margin-bottom: 163px;
+    margin-left: 42px;
+}
+
+.link-header {
+    margin-right: 32px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #173d38;
+    cursor: pointer;
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    background-color: #6FBF44;
+    border-radius: 8px;
+    border: 1px solid #4CB538;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+
+.button-header:hover {
+    background-color: #4CB538;
+    opacity: 0.8;
+}
+
+.logo-image {
+    width: 534px;
+    height: 467px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin-left: 85px;
+    width: 493px;
+}
+
+h1 {
+
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-learn-more {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 900px) {
+    header {
+        margin: 17px 15px 76px 0;
+        text-align: right;
+    }
+
+    .link-header {
+        display: none;
+    }
+
+    .button-header {
+        width: 91px;
+        height: 31px;
+        font-size: 12px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    section {
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 33px;
+        margin: 29px 0 26px 0;
+    }
+
+    .logo-image {
+        display: block;
+        width: 90%;
+        max-width: 312px;
+        height: auto;
+        margin: 59px auto 22px auto;
+    }
+}
